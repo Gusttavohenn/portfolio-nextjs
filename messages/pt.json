@@ -37,7 +37,9 @@
     "grpFront": "Front-end",
     "grpDados": "Bancos de dados",
     "grpInfra": "Infraestrutura",
-    "grpIA": "IA"
+    "grpIA": "IA",
+    "grpRedes": "Redes e segurança",
+    "itemAutomacao": "Automações"
   },
   "AboutSection": {
     "titulo": "Do helpdesk ao back-end",
